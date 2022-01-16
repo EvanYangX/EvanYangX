@@ -1,3 +1,7 @@
+<div align="center">
+	<img src="https://metrics.lecoq.io/sun0225SUN?template=classic&config.timezone=Asia%2FShanghai">
+</div>
+
 ![Github Stats](https://github-readme-stats.vercel.app/api?username=EvanYangX&show_icons=true&theme=dark&count_private=true)
 
 ![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=EvanYangX&theme=dark&layout=compact)
