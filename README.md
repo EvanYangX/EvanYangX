@@ -38,9 +38,9 @@
 - 💞️ I’m doing research at USTC. 
 # 🚀 Action 
 <!-- 连续提交代码天数记录 -->
-<p align="center">
+<!-- <p align="center">
   <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=EvanYangX&theme=dark&hide_border=true" />
-</p>
+</p> -->
 
 <!-- GitHub奖杯🏆
 <div align="center"><img  src="https://github-profile-trophy.vercel.app/?username=EvanYangX&theme=gruvbox&row=1&column=7&no-frame=true&no-bg=true" /></div>
@@ -54,7 +54,7 @@
 <!-- 
 <div align="center">
 	<img src="https://activity-graph.herokuapp.com/graph?username=EvanYangX&theme=xcode" />
-</div> --> -->
+</div> --> 
 
 
 
