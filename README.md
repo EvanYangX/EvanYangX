@@ -1,9 +1,8 @@
 
+<h1 align="center">Hi , I'm EvanYangX</h1>
  <p align="center"><br/>
 </p>
 
-<!-- 敲代码的图片 -->
-<br>
 
 <!-- 个人资料徽标 -->
 <div align="center">
@@ -34,9 +33,9 @@
 ![Qt](https://img.shields.io/badge/Qt-%23217346.svg?style=style=flat-square&logo=Qt&logoColor=white)
 
 - 👋 Hi, I’m @EvanYangX
-- 👀 I’m interested in Deep Learning and System Software
-- 🌱 I’m currently learning Artificial Intelligence and Compilers
-- 💞️ I’m looking to collaborate on ...
+- 👀 I’m interested in Network and System Software
+- 🌱 I’m currently learning Deep Learning and Network
+- 💞️ I’m doing research at USTC. 
 # 🚀 Action 
 <!-- 连续提交代码天数记录 -->
 <p align="center">
@@ -58,8 +57,4 @@
 </div> --> -->
 
 
-# 🤝 Social
 
-<!-- CSDN数据 -->
-<div align="center">
-</div>
