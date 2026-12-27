@@ -25,7 +25,7 @@ I’m curious about how training algorithms interact with the hardware they run 
 <details>
 <summary>中文介绍</summary>
 
-我是 Evan，目前在蚂蚁集团（杭州）担任算法工程师，从事多模态大模型分布式训练系统的研发。
+你好，我是 Evan，目前在蚂蚁集团（杭州）担任算法工程师，从事多模态大模型分布式训练系统的研发。
 
 我主要优化基于 Megatron-LM 的训练引擎，自主设计 GPU 算子和跨卡通信方案，目标是提升训练吞吐量、降低单卡峰值显存占用，让训练任务扩展到更多 GPU 时仍能高效运行。
 
