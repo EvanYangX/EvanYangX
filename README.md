@@ -1,16 +1,16 @@
 # Hi, I’m Evan
 
-I’m an algorithm engineer at **Ant Group** in Hangzhou, China. I build training engines for **multimodal large language models**.
+I’m an algorithm engineer at **Ant Group** in Hangzhou, China. I optimize [Megatron-LM](https://github.com/NVIDIA/Megatron-LM) for training multimodal large language models.
 
-I’m interested in both training algorithms and distributed systems. I like tracing a single training step from the equations in a paper to what each GPU computes and what it has to share with its peers.
+My goal is to **increase training throughput** and **reduce memory use per GPU** so we can train larger models efficiently.
 
 [Personal website](https://evanyangx.github.io/)
 
-## Research interests
+## Training engine optimization
 
-- **Distributed training** — How can we reduce communication overhead and improve model FLOPs utilization (MFU) when a training run spans multiple clusters?
-- **Low-precision training** — Which operations can run at lower precision without compromising convergence?
-- **Fault tolerance and elasticity** — How can a long training run recover from failures and adapt as GPUs become available or go offline?
+- **GPU memory and operator fusion** — I use [FlashAttention](https://github.com/Dao-AILab/flash-attention) to avoid storing the full attention matrix in GPU memory. I also fuse operators to reduce reads and writes of intermediate tensors.
+- **Communication overlap** — I integrate [DeepEP](https://github.com/deepseek-ai/DeepEP) for token dispatch and output aggregation in mixture-of-experts (MoE) models. I overlap data transfers with independent computation so GPUs spend less time waiting.
+- **Parallelism at scale** — I tune how we partition models and distribute work across GPUs, balancing memory use, communication costs, and end-to-end throughput.
 
 ## Education
 
@@ -20,15 +20,15 @@ I’m interested in both training algorithms and distributed systems. I like tra
 <details>
 <summary>中文介绍</summary>
 
-我是 Evan，目前在蚂蚁集团（杭州）担任算法工程师，从事多模态大语言模型训练引擎的研发。
+我是 Evan，在蚂蚁集团（杭州）担任算法工程师，主要优化基于 Megatron-LM 的多模态大模型训练引擎。
 
-我对大模型算法和训练系统都很感兴趣。我喜欢从一次训练迭代入手，弄清楚纸上的公式如何变成每张 GPU 上的计算，以及 GPU 之间需要交换哪些数据。
+我的工作重点是提高训练吞吐量、降低单卡显存占用，支持更大规模的模型训练。
 
-**研究兴趣**
+**训练引擎优化**
 
-- **分布式训练**　当一次训练跨越多个集群时，如何降低通信开销，提高模型算力利用率（MFU）？
-- **低精度训练**　哪些运算可以降低精度，同时保持模型稳定收敛？
-- **容错与弹性训练**　如何让长时间运行的训练任务在故障后快速恢复，并根据可用 GPU 数量调整训练规模？
+- **算子优化与显存效率**　接入 FlashAttention，避免在显存中保存完整的注意力矩阵。通过算子融合，减少中间张量的显存读写。
+- **通信与计算重叠**　在混合专家模型（MoE）训练中接入 DeepEP，完成 token 分发和专家输出合并。利用数据传输的时间执行不依赖这批数据的计算，减少 GPU 等待。
+- **并行策略**　根据模型结构和集群规模调整模型与计算任务的划分方式，在单卡显存、通信开销和端到端训练吞吐量之间做权衡。
 
 我本科毕业于西北工业大学，硕士毕业于中国科学技术大学，专业均为计算机科学与技术。
 
