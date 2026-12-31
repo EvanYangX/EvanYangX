@@ -6,7 +6,7 @@ I design custom GPU operators and communication schemes for a training engine bu
 
 I’m curious about how training algorithms interact with the hardware they run on. When a kernel gets faster on one GPU, how much of that speedup carries over to a full training step across the cluster?
 
-[Personal website](https://evanyangx.github.io/)
+[Personal website](https://evanyangx.github.io/) · [Email](mailto:evanyang1119@gmail.com)
 
 ## Research & engineering interests
 
